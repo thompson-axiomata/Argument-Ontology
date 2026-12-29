@@ -1,8 +1,12 @@
-## Argument Ontology (ARGO) · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Argument Ontology (ARGO) · Independent study guide
 
 [Explore Argument Ontology (ARGO) in WebVOWL](https://webvowl.thompsonaxiomata.com/#argo-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/argo/) · [Publisher resource](https://github.com/NCOR-Organization/Argument-Ontology)
 
 v.4 development release · NCOR. Development version. Its BFO and CCO imports are not included. [Publisher download](https://raw.githubusercontent.com/NCOR-Organization/Argument-Ontology/67582e15b7e1c2fba0e03d88f9f417f49b22a962/Ontology/argo.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Argument Ontology (ArgO) architecture: top level, argument"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/Argument-Ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/Argument-Ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Argument Ontology (ARGO), vocabulary"></a></p>
 
