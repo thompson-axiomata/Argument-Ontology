@@ -6,6 +6,8 @@ Consider two arguments for the conclusion that the library is closed. One cites 
 
 [Project page](https://ncor-network.org/argo/) · [Ontology](Ontology/argo.ttl) · [Identifier registry](Identifiers/registry.csv) · [Usage guide](docs/usage.md)
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## Open ARGO with CCO 2.2
 
 This development version uses Basic Formal Ontology (BFO) and five modules from [Common Core Ontologies 2.2](https://github.com/CommonCoreOntology/CommonCoreOntologies/releases/tag/v2.2).
